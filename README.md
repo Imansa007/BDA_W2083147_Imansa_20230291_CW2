@@ -12,6 +12,6 @@ Region: Korea Central · Resource group: rga-bda-w2083147 · Storage account: st
 - Row count: 9,000 · Columns: 9
 - Columns: ProductID, ProductCategory, ProductBrand, ProductPrice, CustomerAge, CustomerGender, PurchaseFrequency, CustomerSatisfaction, PurchaseIntent
 - ProductID: 9,000 distinct values (one row per product, checked with nunique())
-- Licence: [copy exactly from the Kaggle page]
+- Licence:https://creativecommons.org/licenses/by/4.0/
 - Label: PurchaseIntent (share of 1s = 0.566)
 - The original file is kept unmodified in data/raw/ and is not pushed to GitHub (see .gitignore).
