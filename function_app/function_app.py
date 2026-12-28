@@ -1,79 +1,80 @@
 """
-Phase 2 alert Function (Python v2 programming model, Flex Consumption plan).
+Phase 2.3 - Serverless event-driven validation function (Track ODD).
 
-Trigger : a new/updated blob under streaming/asa/... written by Stream Analytics, delivered through
-          Event Grid (source="EventGrid"), which is the blob-trigger mode the Flex Consumption plan supports.
-Logic   : read every line (one 10-second window per category) and check the alert thresholds.
-Output  : one alert summary per source blob in streaming/alerts/... plus a WARNING log line per alert
-          (visible in Application Insights and the Log stream).
-Thresholds are app settings, so they can be tuned without redeploying the code.
+Trigger : Blob trigger (Event Grid source) on every ASA window file written to
+          streaming/asa/{date}/{time}/... (newline-delimited JSON, one line per
+          category per 10-second tumbling window).
+Rule    : ALERT when AvgMetricValue < 0, i.e. the average normalised customer
+          satisfaction in that window is below neutral (CustomerSatisfaction < 3).
+          THIS IS A COURSEWORK THRESHOLD, NOT AN OBSERVED OPERATIONAL POLICY.
+Output  : - structured JSON log lines to Application Insights (traces table):
+              WINDOW_CHECK {...}  one per window
+              ALERT {...}         one per window that breaches the threshold
+              FILE_SUMMARY {...}  one per file
+          - alert records written to streaming/alerts/{same path}.
+            The file is fully re-evaluated on each trigger and the alert blob is
+            overwritten, so re-processing is idempotent.
+Settings: StreamingStorage  (app setting, storage connection - never in code)
+          ALERT_AVG_METRIC_BELOW (optional, default 0)
 """
 import json
 import logging
 import os
-from datetime import datetime, timezone
 
 import azure.functions as func
 
 app = func.FunctionApp()
 
-MAX_AVG_PRICE = float(os.getenv("ALERT_MAX_AVG_PRICE", "2500"))
-MIN_INTENT_RATE = float(os.getenv("ALERT_MIN_INTENT_RATE", "0.2"))
-MIN_EVENTS = int(os.getenv("ALERT_MIN_EVENTS", "10"))
+THRESHOLD = float(os.environ.get("ALERT_AVG_METRIC_BELOW", "0"))
+THRESHOLD_NOTE = "coursework threshold, not observed operational policy"
 
 
-def check_window(row):
-    """Return the reasons a window looks wrong (an empty list means normal)."""
-    reasons = []
-    if int(row.get("event_count", 0)) < MIN_EVENTS:  # tiny partial windows are too noisy to judge
-        return reasons
-    avg_price = float(row.get("avg_price", 0))
-    intent = float(row.get("purchase_intent_rate", 1))
-    if avg_price > MAX_AVG_PRICE:
-        reasons.append(f"avg_price {avg_price:.0f} > {MAX_AVG_PRICE:.0f}")
-    if intent < MIN_INTENT_RATE:
-        reasons.append(f"purchase_intent_rate {intent:.2f} < {MIN_INTENT_RATE}")
-    return reasons
-
-
-@app.blob_trigger(arg_name="blob", path="streaming/asa/{name}",
-                  connection="StreamingStorage", source="EventGrid")
-@app.blob_output(arg_name="alerts", path="streaming/alerts/{name}",
-                 connection="StreamingStorage")
-def asa_window_alerts(blob: func.InputStream, alerts: func.Out[str]) -> None:
-    rows, bad_lines = [], 0
-    for line in blob.read().decode("utf-8").splitlines():
-        if not line.strip():
+def evaluate(text, source):
+    """Parse NDJSON window rows and return (checked_rows, alerts, bad_lines)."""
+    checked, alerts, bad = [], [], 0
+    for line in text.splitlines():
+        line = line.strip()
+        if not line:
             continue
         try:
-            rows.append(json.loads(line))
-        except json.JSONDecodeError:
-            bad_lines += 1
+            row = json.loads(line)
+            avg = float(row["AvgMetricValue"])
+        except (ValueError, KeyError, TypeError):
+            bad += 1
+            continue
+        record = {
+            "category": row.get("category"),
+            "window_end": row.get("WindowEnd"),
+            "event_volume": row.get("EventVolume"),
+            "avg_metric_value": round(avg, 4),
+            "max_latency_ms": row.get("MaxLatencyMs"),
+            "source_blob": source,
+        }
+        checked.append(record)
+        if avg < THRESHOLD:
+            alerts.append({**record,
+                           "rule": f"AvgMetricValue < {THRESHOLD}",
+                           "meaning": "low average customer satisfaction in window",
+                           "threshold_note": THRESHOLD_NOTE})
+    return checked, alerts, bad
 
-    found = []
-    for row in rows:
-        reasons = check_window(row)
-        if reasons:
-            alert = {
-                "category": row.get("category"),
-                "window_end": row.get("window_end"),
-                "event_count": row.get("event_count"),
-                "avg_price": round(float(row.get("avg_price", 0)), 2),
-                "purchase_intent_rate": round(float(row.get("purchase_intent_rate", 0)), 4),
-                "labelled_anomaly_events": row.get("anomaly_events", 0),  # only used to verify alerts, never to raise them
-                "reasons": reasons,
-            }
-            found.append(alert)
-            logging.warning("ALERT %s window %s: %s", alert["category"], alert["window_end"], "; ".join(reasons))
 
-    summary = {
-        "source_blob": blob.name,
-        "checked_at": datetime.now(timezone.utc).isoformat(),
-        "windows_checked": len(rows),
-        "bad_lines": bad_lines,
-        "thresholds": {"max_avg_price": MAX_AVG_PRICE, "min_intent_rate": MIN_INTENT_RATE, "min_events": MIN_EVENTS},
-        "alert_count": len(found),
-        "alerts": found,
-    }
-    alerts.set(json.dumps(summary, indent=2))  # same name as the source blob, so re-runs overwrite (idempotent)
-    logging.info("checked %d windows in %s -> %d alert(s)", len(rows), blob.name, len(found))
+@app.blob_trigger(arg_name="window", path="streaming/asa/{name}",
+                  connection="StreamingStorage", source="EventGrid")
+@app.blob_output(arg_name="alertsout", path="streaming/alerts/{name}",
+                 connection="StreamingStorage")
+def validate_window(window: func.InputStream, alertsout: func.Out[str]):
+    source = window.name
+    checked, alerts, bad = evaluate(window.read().decode("utf-8"), source)
+
+    for r in checked:
+        logging.info("WINDOW_CHECK %s", json.dumps(r))
+    for a in alerts:
+        logging.warning("ALERT %s", json.dumps(a))
+
+    logging.info("FILE_SUMMARY %s", json.dumps({
+        "source_blob": source, "windows_checked": len(checked),
+        "alerts": len(alerts), "malformed_lines": bad,
+        "threshold": THRESHOLD, "threshold_note": THRESHOLD_NOTE}))
+
+    alertsout.set("\n".join(json.dumps(a) for a in alerts) + ("\n" if alerts else ""))
