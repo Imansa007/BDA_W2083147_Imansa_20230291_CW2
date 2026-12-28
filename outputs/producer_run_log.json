@@ -1,0 +1,11 @@
+{
+  "seed": 42,
+  "replay_start": "2026-12-28T08:41:38+00:00",
+  "rate_per_sec": 10,
+  "planned_events": 900,
+  "origin": "simulated",
+  "source_file": "data\\silver_export.csv",
+  "sent": 900,
+  "failed": 0,
+  "ended": "2026-12-28T08:43:20+00:00"
+}
