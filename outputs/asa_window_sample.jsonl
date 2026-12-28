@@ -1,0 +1,160 @@
+{"category":"Tablets","WindowEnd":"2026-12-28T09:20:30.0000000Z","EventVolume":14,"AvgMetricValue":0.07142857142857142,"MaxLatencyMs":656}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:20:30.0000000Z","EventVolume":16,"AvgMetricValue":-0.1875,"MaxLatencyMs":456}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:20:30.0000000Z","EventVolume":18,"AvgMetricValue":-0.05555555555555555,"MaxLatencyMs":596}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:20:30.0000000Z","EventVolume":12,"AvgMetricValue":0.0,"MaxLatencyMs":350}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:20:30.0000000Z","EventVolume":21,"AvgMetricValue":0.19047619047619047,"MaxLatencyMs":521}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:20:40.0000000Z","EventVolume":18,"AvgMetricValue":0.3055555555555556,"MaxLatencyMs":530}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:20:40.0000000Z","EventVolume":20,"AvgMetricValue":-0.05,"MaxLatencyMs":614}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:20:40.0000000Z","EventVolume":16,"AvgMetricValue":0.0,"MaxLatencyMs":576}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:20:40.0000000Z","EventVolume":22,"AvgMetricValue":0.06818181818181818,"MaxLatencyMs":749}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:20:40.0000000Z","EventVolume":24,"AvgMetricValue":-0.0625,"MaxLatencyMs":1287}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:20:50.0000000Z","EventVolume":21,"AvgMetricValue":0.3333333333333333,"MaxLatencyMs":545}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:20:50.0000000Z","EventVolume":16,"AvgMetricValue":0.09375,"MaxLatencyMs":594}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:20:50.0000000Z","EventVolume":22,"AvgMetricValue":0.1590909090909091,"MaxLatencyMs":996}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:20:50.0000000Z","EventVolume":18,"AvgMetricValue":-0.1388888888888889,"MaxLatencyMs":1037}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:20:50.0000000Z","EventVolume":23,"AvgMetricValue":0.21739130434782608,"MaxLatencyMs":1398}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:00.0000000Z","EventVolume":23,"AvgMetricValue":0.2608695652173913,"MaxLatencyMs":1048}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:00.0000000Z","EventVolume":17,"AvgMetricValue":-0.29411764705882354,"MaxLatencyMs":356}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:00.0000000Z","EventVolume":14,"AvgMetricValue":-0.2857142857142857,"MaxLatencyMs":519}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:00.0000000Z","EventVolume":25,"AvgMetricValue":-0.06,"MaxLatencyMs":810}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:00.0000000Z","EventVolume":19,"AvgMetricValue":-0.21052631578947367,"MaxLatencyMs":586}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:10.0000000Z","EventVolume":20,"AvgMetricValue":-0.2,"MaxLatencyMs":505}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:10.0000000Z","EventVolume":17,"AvgMetricValue":0.17647058823529413,"MaxLatencyMs":840}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:10.0000000Z","EventVolume":17,"AvgMetricValue":0.38235294117647056,"MaxLatencyMs":602}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:10.0000000Z","EventVolume":16,"AvgMetricValue":-0.03125,"MaxLatencyMs":533}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:10.0000000Z","EventVolume":23,"AvgMetricValue":-0.043478260869565216,"MaxLatencyMs":645}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:20.0000000Z","EventVolume":21,"AvgMetricValue":0.0,"MaxLatencyMs":545}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:20.0000000Z","EventVolume":23,"AvgMetricValue":0.10869565217391304,"MaxLatencyMs":496}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:20.0000000Z","EventVolume":15,"AvgMetricValue":-0.23333333333333334,"MaxLatencyMs":465}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:20.0000000Z","EventVolume":22,"AvgMetricValue":-0.045454545454545456,"MaxLatencyMs":576}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:20.0000000Z","EventVolume":17,"AvgMetricValue":0.08823529411764706,"MaxLatencyMs":685}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:30.0000000Z","EventVolume":14,"AvgMetricValue":-0.39285714285714285,"MaxLatencyMs":607}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:30.0000000Z","EventVolume":18,"AvgMetricValue":0.05555555555555555,"MaxLatencyMs":705}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:30.0000000Z","EventVolume":21,"AvgMetricValue":-0.09523809523809523,"MaxLatencyMs":585}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:30.0000000Z","EventVolume":21,"AvgMetricValue":-0.16666666666666666,"MaxLatencyMs":860}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:30.0000000Z","EventVolume":16,"AvgMetricValue":0.09375,"MaxLatencyMs":547}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:40.0000000Z","EventVolume":16,"AvgMetricValue":0.0,"MaxLatencyMs":602}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:40.0000000Z","EventVolume":19,"AvgMetricValue":0.18421052631578946,"MaxLatencyMs":646}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:40.0000000Z","EventVolume":27,"AvgMetricValue":-0.1111111111111111,"MaxLatencyMs":903}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:40.0000000Z","EventVolume":16,"AvgMetricValue":0.375,"MaxLatencyMs":610}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:40.0000000Z","EventVolume":13,"AvgMetricValue":-0.3076923076923077,"MaxLatencyMs":432}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:21:50.0000000Z","EventVolume":21,"AvgMetricValue":0.0,"MaxLatencyMs":613}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:21:50.0000000Z","EventVolume":25,"AvgMetricValue":-0.1,"MaxLatencyMs":597}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:21:50.0000000Z","EventVolume":20,"AvgMetricValue":0.275,"MaxLatencyMs":716}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:21:50.0000000Z","EventVolume":13,"AvgMetricValue":-0.46153846153846156,"MaxLatencyMs":760}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:21:50.0000000Z","EventVolume":17,"AvgMetricValue":-0.058823529411764705,"MaxLatencyMs":841}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:00.0000000Z","EventVolume":17,"AvgMetricValue":-0.17647058823529413,"MaxLatencyMs":612}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:00.0000000Z","EventVolume":21,"AvgMetricValue":0.09523809523809523,"MaxLatencyMs":593}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:00.0000000Z","EventVolume":19,"AvgMetricValue":0.10526315789473684,"MaxLatencyMs":680}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:00.0000000Z","EventVolume":20,"AvgMetricValue":-0.1,"MaxLatencyMs":482}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:00.0000000Z","EventVolume":18,"AvgMetricValue":-0.2222222222222222,"MaxLatencyMs":703}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:10.0000000Z","EventVolume":26,"AvgMetricValue":-0.09615384615384616,"MaxLatencyMs":640}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:10.0000000Z","EventVolume":18,"AvgMetricValue":0.25,"MaxLatencyMs":840}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:10.0000000Z","EventVolume":23,"AvgMetricValue":0.021739130434782608,"MaxLatencyMs":586}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:10.0000000Z","EventVolume":18,"AvgMetricValue":0.0,"MaxLatencyMs":592}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:10.0000000Z","EventVolume":13,"AvgMetricValue":0.19230769230769232,"MaxLatencyMs":552}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:20.0000000Z","EventVolume":22,"AvgMetricValue":0.0,"MaxLatencyMs":1166}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:20.0000000Z","EventVolume":14,"AvgMetricValue":0.03571428571428571,"MaxLatencyMs":519}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:20.0000000Z","EventVolume":13,"AvgMetricValue":0.15384615384615385,"MaxLatencyMs":391}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:20.0000000Z","EventVolume":23,"AvgMetricValue":-0.06521739130434782,"MaxLatencyMs":496}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:20.0000000Z","EventVolume":28,"AvgMetricValue":0.017857142857142856,"MaxLatencyMs":857}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:30.0000000Z","EventVolume":15,"AvgMetricValue":-0.13333333333333333,"MaxLatencyMs":559}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:30.0000000Z","EventVolume":19,"AvgMetricValue":-0.07894736842105263,"MaxLatencyMs":397}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:30.0000000Z","EventVolume":20,"AvgMetricValue":0.275,"MaxLatencyMs":572}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:30.0000000Z","EventVolume":14,"AvgMetricValue":0.03571428571428571,"MaxLatencyMs":691}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:30.0000000Z","EventVolume":16,"AvgMetricValue":-0.03125,"MaxLatencyMs":362}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:40.0000000Z","EventVolume":16,"AvgMetricValue":0.0,"MaxLatencyMs":674}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:40.0000000Z","EventVolume":25,"AvgMetricValue":0.14,"MaxLatencyMs":608}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:40.0000000Z","EventVolume":15,"AvgMetricValue":-0.23333333333333334,"MaxLatencyMs":466}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:40.0000000Z","EventVolume":18,"AvgMetricValue":-0.1111111111111111,"MaxLatencyMs":616}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:40.0000000Z","EventVolume":18,"AvgMetricValue":0.1388888888888889,"MaxLatencyMs":422}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:22:50.0000000Z","EventVolume":20,"AvgMetricValue":0.125,"MaxLatencyMs":790}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:22:50.0000000Z","EventVolume":32,"AvgMetricValue":-0.125,"MaxLatencyMs":646}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:22:50.0000000Z","EventVolume":12,"AvgMetricValue":0.125,"MaxLatencyMs":455}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:22:50.0000000Z","EventVolume":16,"AvgMetricValue":-0.09375,"MaxLatencyMs":812}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:22:50.0000000Z","EventVolume":14,"AvgMetricValue":-0.07142857142857142,"MaxLatencyMs":456}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:00.0000000Z","EventVolume":21,"AvgMetricValue":-0.14285714285714285,"MaxLatencyMs":1166}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:00.0000000Z","EventVolume":17,"AvgMetricValue":0.0,"MaxLatencyMs":627}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:00.0000000Z","EventVolume":14,"AvgMetricValue":0.07142857142857142,"MaxLatencyMs":565}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:00.0000000Z","EventVolume":24,"AvgMetricValue":0.125,"MaxLatencyMs":642}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:00.0000000Z","EventVolume":13,"AvgMetricValue":-0.34615384615384615,"MaxLatencyMs":411}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:10.0000000Z","EventVolume":23,"AvgMetricValue":0.17391304347826086,"MaxLatencyMs":726}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:10.0000000Z","EventVolume":13,"AvgMetricValue":-0.34615384615384615,"MaxLatencyMs":458}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:10.0000000Z","EventVolume":15,"AvgMetricValue":0.03333333333333333,"MaxLatencyMs":952}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:10.0000000Z","EventVolume":21,"AvgMetricValue":-0.11904761904761904,"MaxLatencyMs":738}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:10.0000000Z","EventVolume":22,"AvgMetricValue":0.045454545454545456,"MaxLatencyMs":613}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:20.0000000Z","EventVolume":17,"AvgMetricValue":-0.029411764705882353,"MaxLatencyMs":632}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:20.0000000Z","EventVolume":18,"AvgMetricValue":-0.3333333333333333,"MaxLatencyMs":533}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:20.0000000Z","EventVolume":24,"AvgMetricValue":0.125,"MaxLatencyMs":681}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:20.0000000Z","EventVolume":16,"AvgMetricValue":0.375,"MaxLatencyMs":834}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:20.0000000Z","EventVolume":22,"AvgMetricValue":0.11363636363636363,"MaxLatencyMs":603}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:30.0000000Z","EventVolume":20,"AvgMetricValue":-0.35,"MaxLatencyMs":632}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:30.0000000Z","EventVolume":25,"AvgMetricValue":0.18,"MaxLatencyMs":780}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:30.0000000Z","EventVolume":20,"AvgMetricValue":-0.05,"MaxLatencyMs":517}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:30.0000000Z","EventVolume":15,"AvgMetricValue":0.16666666666666666,"MaxLatencyMs":802}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:30.0000000Z","EventVolume":19,"AvgMetricValue":0.02631578947368421,"MaxLatencyMs":542}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:40.0000000Z","EventVolume":13,"AvgMetricValue":0.07692307692307693,"MaxLatencyMs":779}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:40.0000000Z","EventVolume":26,"AvgMetricValue":-0.09615384615384616,"MaxLatencyMs":888}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:40.0000000Z","EventVolume":20,"AvgMetricValue":0.1,"MaxLatencyMs":1224}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:40.0000000Z","EventVolume":17,"AvgMetricValue":0.29411764705882354,"MaxLatencyMs":621}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:40.0000000Z","EventVolume":22,"AvgMetricValue":-0.20454545454545456,"MaxLatencyMs":480}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:23:50.0000000Z","EventVolume":22,"AvgMetricValue":0.20454545454545456,"MaxLatencyMs":454}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:23:50.0000000Z","EventVolume":21,"AvgMetricValue":-0.14285714285714285,"MaxLatencyMs":595}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:23:50.0000000Z","EventVolume":16,"AvgMetricValue":0.21875,"MaxLatencyMs":475}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:23:50.0000000Z","EventVolume":16,"AvgMetricValue":-0.03125,"MaxLatencyMs":512}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:23:50.0000000Z","EventVolume":18,"AvgMetricValue":0.08333333333333333,"MaxLatencyMs":720}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:00.0000000Z","EventVolume":22,"AvgMetricValue":0.18181818181818182,"MaxLatencyMs":501}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:00.0000000Z","EventVolume":18,"AvgMetricValue":-0.16666666666666666,"MaxLatencyMs":645}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:00.0000000Z","EventVolume":16,"AvgMetricValue":0.21875,"MaxLatencyMs":465}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:00.0000000Z","EventVolume":18,"AvgMetricValue":-0.027777777777777776,"MaxLatencyMs":361}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:00.0000000Z","EventVolume":18,"AvgMetricValue":-0.25,"MaxLatencyMs":588}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:10.0000000Z","EventVolume":18,"AvgMetricValue":0.25,"MaxLatencyMs":562}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:10.0000000Z","EventVolume":18,"AvgMetricValue":0.05555555555555555,"MaxLatencyMs":517}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:10.0000000Z","EventVolume":20,"AvgMetricValue":0.15,"MaxLatencyMs":365}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:10.0000000Z","EventVolume":16,"AvgMetricValue":0.40625,"MaxLatencyMs":425}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:10.0000000Z","EventVolume":24,"AvgMetricValue":-0.10416666666666667,"MaxLatencyMs":1182}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:20.0000000Z","EventVolume":11,"AvgMetricValue":-0.13636363636363635,"MaxLatencyMs":490}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:20.0000000Z","EventVolume":25,"AvgMetricValue":0.04,"MaxLatencyMs":896}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:20.0000000Z","EventVolume":14,"AvgMetricValue":0.10714285714285714,"MaxLatencyMs":532}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:20.0000000Z","EventVolume":30,"AvgMetricValue":-0.18333333333333332,"MaxLatencyMs":627}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:20.0000000Z","EventVolume":15,"AvgMetricValue":0.13333333333333333,"MaxLatencyMs":575}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:30.0000000Z","EventVolume":19,"AvgMetricValue":0.05263157894736842,"MaxLatencyMs":477}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:30.0000000Z","EventVolume":16,"AvgMetricValue":0.15625,"MaxLatencyMs":323}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:30.0000000Z","EventVolume":20,"AvgMetricValue":0.05,"MaxLatencyMs":1010}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:30.0000000Z","EventVolume":18,"AvgMetricValue":-0.08333333333333333,"MaxLatencyMs":695}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:30.0000000Z","EventVolume":20,"AvgMetricValue":-0.075,"MaxLatencyMs":1131}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:40.0000000Z","EventVolume":22,"AvgMetricValue":-0.11363636363636363,"MaxLatencyMs":919}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:40.0000000Z","EventVolume":21,"AvgMetricValue":-0.14285714285714285,"MaxLatencyMs":576}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:40.0000000Z","EventVolume":16,"AvgMetricValue":-0.03125,"MaxLatencyMs":867}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:40.0000000Z","EventVolume":20,"AvgMetricValue":-0.1,"MaxLatencyMs":568}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:40.0000000Z","EventVolume":12,"AvgMetricValue":0.16666666666666666,"MaxLatencyMs":512}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:24:50.0000000Z","EventVolume":16,"AvgMetricValue":-0.125,"MaxLatencyMs":496}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:24:50.0000000Z","EventVolume":20,"AvgMetricValue":-0.075,"MaxLatencyMs":992}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:24:50.0000000Z","EventVolume":18,"AvgMetricValue":-0.05555555555555555,"MaxLatencyMs":790}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:24:50.0000000Z","EventVolume":26,"AvgMetricValue":0.09615384615384616,"MaxLatencyMs":545}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:24:50.0000000Z","EventVolume":17,"AvgMetricValue":-0.2647058823529412,"MaxLatencyMs":1038}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:25:00.0000000Z","EventVolume":20,"AvgMetricValue":-0.025,"MaxLatencyMs":627}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:25:00.0000000Z","EventVolume":19,"AvgMetricValue":-0.15789473684210525,"MaxLatencyMs":527}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:25:00.0000000Z","EventVolume":23,"AvgMetricValue":-0.21739130434782608,"MaxLatencyMs":443}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:25:00.0000000Z","EventVolume":23,"AvgMetricValue":-0.043478260869565216,"MaxLatencyMs":522}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:25:00.0000000Z","EventVolume":11,"AvgMetricValue":-0.045454545454545456,"MaxLatencyMs":820}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:25:10.0000000Z","EventVolume":17,"AvgMetricValue":0.14705882352941177,"MaxLatencyMs":802}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:25:10.0000000Z","EventVolume":23,"AvgMetricValue":-0.021739130434782608,"MaxLatencyMs":735}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:25:10.0000000Z","EventVolume":20,"AvgMetricValue":-0.15,"MaxLatencyMs":660}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:25:10.0000000Z","EventVolume":21,"AvgMetricValue":-0.11904761904761904,"MaxLatencyMs":867}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:25:10.0000000Z","EventVolume":19,"AvgMetricValue":-0.21052631578947367,"MaxLatencyMs":593}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:25:20.0000000Z","EventVolume":14,"AvgMetricValue":-0.07142857142857142,"MaxLatencyMs":371}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:25:20.0000000Z","EventVolume":27,"AvgMetricValue":0.07407407407407407,"MaxLatencyMs":928}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:25:20.0000000Z","EventVolume":19,"AvgMetricValue":-0.05263157894736842,"MaxLatencyMs":697}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:25:20.0000000Z","EventVolume":20,"AvgMetricValue":-0.075,"MaxLatencyMs":557}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:25:20.0000000Z","EventVolume":19,"AvgMetricValue":-0.21052631578947367,"MaxLatencyMs":781}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:25:30.0000000Z","EventVolume":13,"AvgMetricValue":-0.11538461538461539,"MaxLatencyMs":898}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:25:30.0000000Z","EventVolume":21,"AvgMetricValue":-0.2857142857142857,"MaxLatencyMs":491}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:25:30.0000000Z","EventVolume":18,"AvgMetricValue":0.0,"MaxLatencyMs":1157}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:25:30.0000000Z","EventVolume":22,"AvgMetricValue":-0.13636363636363635,"MaxLatencyMs":952}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:25:30.0000000Z","EventVolume":22,"AvgMetricValue":-0.18181818181818182,"MaxLatencyMs":673}
+{"category":"Tablets","WindowEnd":"2026-12-28T09:25:40.0000000Z","EventVolume":8,"AvgMetricValue":-0.1875,"MaxLatencyMs":675}
+{"category":"Smartphones","WindowEnd":"2026-12-28T09:25:40.0000000Z","EventVolume":17,"AvgMetricValue":-0.17647058823529413,"MaxLatencyMs":697}
+{"category":"Smart Watches","WindowEnd":"2026-12-28T09:25:40.0000000Z","EventVolume":12,"AvgMetricValue":0.25,"MaxLatencyMs":732}
+{"category":"Laptops","WindowEnd":"2026-12-28T09:25:40.0000000Z","EventVolume":12,"AvgMetricValue":-0.125,"MaxLatencyMs":509}
+{"category":"Headphones","WindowEnd":"2026-12-28T09:25:40.0000000Z","EventVolume":16,"AvgMetricValue":0.0,"MaxLatencyMs":681}
