@@ -1,0 +1,18 @@
+=== Partition key evidence (1,000 documents) ===
+documents=1000  distinct product_id=1000  -> docs per /product_id value: max 1
+distinct category=5  docs per /category value:
+  Smartphones     211  (1.05 x mean)
+  Laptops         207  (1.03 x mean)
+  Tablets         204  (1.02 x mean)
+  Smart Watches   203  (1.01 x mean)
+  Headphones      175  (0.88 x mean)
+physical partitions (feed ranges): 1
+
+test document: id=consumer_electronics_sales_data.csv_0  product_id=5874
+
+=== RU benchmark (5 runs each; RU from x-ms-request-charge) ===
+operation                                                     rows   RU min   RU med   RU max   ms med
+(a) point read: read_item(id, partition_key)                     1     1.00     1.00     1.00     87.5
+(b) projected single-partition query (product_id = @pid)         1     2.82     2.82     2.82     87.5
+(c) cross-partition query: secondary_metric <= 2               408    14.15    14.15    14.15     90.2
+(d) extra - cross-partition query: category = 'Laptops'        207     8.11     8.11     8.11     88.2

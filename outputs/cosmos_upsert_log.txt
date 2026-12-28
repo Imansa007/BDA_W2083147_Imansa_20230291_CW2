@@ -1,0 +1,15 @@
+Bulk upsert to GlobalMartDB/ProductDocs (partition key /product_id)
+source=cosmos_docs.parquet documents=1000 workers=8
+upserted 100/1000  failed=0  RU so far=743.0
+upserted 200/1000  failed=0  RU so far=1486.0
+upserted 300/1000  failed=0  RU so far=2229.0
+upserted 400/1000  failed=0  RU so far=2972.0
+upserted 500/1000  failed=0  RU so far=3715.0
+upserted 600/1000  failed=0  RU so far=4458.0
+upserted 700/1000  failed=0  RU so far=5201.0
+upserted 800/1000  failed=0  RU so far=5944.0
+upserted 900/1000  failed=0  RU so far=6687.0
+upserted 1000/1000  failed=0  RU so far=7430.0
+DONE upserted=1000 failed=0 seconds=9.9
+total RU=7430.0  average RU per upsert=7.43
+documents now in container: 1000
