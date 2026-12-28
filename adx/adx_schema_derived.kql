@@ -1,0 +1,4 @@
+﻿ElectronicsSales
+| getschema
+| where ColumnName in ("event_timestamp", "summary_context", "generated_fields", "scd_value")
+| project ColumnName, ColumnType

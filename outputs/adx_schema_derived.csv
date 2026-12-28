@@ -1,0 +1,5 @@
+﻿"ColumnName","ColumnType"
+"event_timestamp","datetime"
+"summary_context","string"
+"scd_value","real"
+"generated_fields","string"

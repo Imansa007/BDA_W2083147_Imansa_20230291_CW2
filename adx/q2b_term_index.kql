@@ -1,0 +1,6 @@
+﻿// Q2b: has = whole indexed terms; contains = substring scan
+ElectronicsSales
+| summarize has_Smart       = countif(summary_context has "Smart"),
+            contains_Smart  = countif(summary_context contains "Smart"),
+            has_Smartphones = countif(summary_context has "Smartphones"),
+            has_HP          = countif(summary_context has "HP")

@@ -1,0 +1,5 @@
+﻿// Q3: daily volume by category. event_timestamp is SIMULATED (2025-01-01 + row x 5 min), not a source date
+ElectronicsSales
+| summarize Records = count() by Day = bin(todatetime(event_timestamp), 1d), category
+| order by Day asc, category asc
+| render timechart

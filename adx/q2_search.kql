@@ -1,0 +1,6 @@
+﻿// Q2: term search on the GENERATED summary_context (built in Silver from brand, category, price, satisfaction)
+let search_terms = dynamic(["Samsung", "Sony", "Apple", "Laptops", "Tablets"]);
+ElectronicsSales
+| where summary_context has_any (search_terms)
+| summarize Matches = count() by ProductBrand, category
+| order by Matches desc

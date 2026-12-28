@@ -1,0 +1,11 @@
+﻿// Q1: 95th percentile price and mean satisfaction by category
+ElectronicsSales
+| where isnotempty(category) and isnotnull(primary_metric) and isnotnull(secondary_metric)
+| summarize P95 = percentile(primary_metric, 95),
+            MeanSat = avg(secondary_metric),
+            Records = count() by category
+| project category,
+          P95_Price_published_currency = round(P95, 2),
+          Mean_Satisfaction_1_to_5 = round(MeanSat, 2),
+          Records
+| order by P95_Price_published_currency desc
