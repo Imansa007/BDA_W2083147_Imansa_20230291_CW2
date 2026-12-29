@@ -1,0 +1,40 @@
+{
+  "source": "data/silver_export.csv (native Kaggle columns)",
+  "original_rows": 9000,
+  "distinct_product_ids": 9000,
+  "max_rows_per_product_id": 1,
+  "split": "group-aware by ProductID, seed 42, test share 0.2",
+  "product_ids_in_both_sets": 0,
+  "features": [
+    "ProductCategory",
+    "ProductBrand",
+    "ProductPrice",
+    "CustomerAge",
+    "CustomerGender",
+    "PurchaseFrequency",
+    "CustomerSatisfaction"
+  ],
+  "label": "PurchaseIntent",
+  "excluded": [
+    "ProductID",
+    "all derived/generated columns"
+  ],
+  "all": {
+    "rows": 9000,
+    "label_0": 3902,
+    "label_1": 5098,
+    "positive_rate": 0.5664
+  },
+  "train": {
+    "rows": 7200,
+    "label_0": 3142,
+    "label_1": 4058,
+    "positive_rate": 0.5636
+  },
+  "test": {
+    "rows": 1800,
+    "label_0": 760,
+    "label_1": 1040,
+    "positive_rate": 0.5778
+  }
+}

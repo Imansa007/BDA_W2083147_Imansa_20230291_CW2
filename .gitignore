@@ -6,3 +6,4 @@ data/raw/
 evidence/video/
 local.settings.json
 .vscode/
+data/automl/
