@@ -1,0 +1,64 @@
+{
+  "job_name": "automl-purchase-intent",
+  "experiment": "Default",
+  "task": "classification",
+  "target": "PurchaseIntent",
+  "primary_metric": "AUC_weighted",
+  "validation": "5-fold cross-validation on train (7200 rows)",
+  "test_data": "purchase-intent-test:1 (1800 rows, group split by ProductID)",
+  "compute": "cpu-cluster (Standard_DS2_v2, min 0, max 1, idle 120 s)",
+  "experiment_timeout_minutes": 15,
+  "status": "Completed (experiment timeout reached)",
+  "data_guardrails": {
+    "class_balancing_detection": "Passed",
+    "missing_feature_values_imputation": "Passed",
+    "high_cardinality_feature_detection": "Passed"
+  },
+  "duration": "30m 48s (compute duration 30m 48s)",
+  "iterations": 21,
+  "algorithms_tried": ["LightGBM", "XGBoostClassifier", "RandomForest", "ExtremeRandomTrees", "LogisticRegression", "VotingEnsemble"],
+  "leaderboard_top5_cv_auc_weighted": {
+    "VotingEnsemble": 0.95121,
+    "MaxAbsScaler, LightGBM": 0.95100,
+    "MaxAbsScaler, LightGBM (2)": 0.95087,
+    "StandardScalerWrapper, RandomForest": 0.95069,
+    "StandardScalerWrapper, XGBoostClassifier": 0.95017
+  },
+  "best_model": "VotingEnsemble",
+  "cv_metrics": {
+    "AUC_weighted": 0.9512149,
+    "accuracy": 0.9513889,
+    "f1_score_weighted": 0.9513402,
+    "confusion_matrix": {"TN": 2941, "FP": 201, "FN": 149, "TP": 3909}
+  },
+  "test_metrics": {
+    "AUC_weighted": 0.9631503,
+    "accuracy": 0.96,
+    "f1_score_binary": 0.9654511,
+    "f1_score_weighted": 0.9599856,
+    "precision_score_binary": 0.9636015,
+    "recall_score_binary": 0.9673077,
+    "confusion_matrix": {"TN": 722, "FP": 38, "FN": 34, "TP": 1006}
+  },
+  "responsible_ai_overview_5000_sample": {
+    "accuracy": 0.951,
+    "false_positive_rate": 0.066,
+    "false_negative_rate": 0.037,
+    "selection_rate": 0.571,
+    "incorrect": 247
+  },
+  "aggregate_feature_importance_approx": {
+    "CustomerGender": 0.90,
+    "CustomerSatisfaction": 0.85,
+    "CustomerAge": 0.60,
+    "ProductPrice": 0.02,
+    "PurchaseFrequency": 0.02,
+    "ProductBrand": 0.011,
+    "ProductCategory": 0.005
+  },
+  "notes": [
+    "Feature importance values read from the Studio Responsible AI chart; the three smallest are approximate except ProductBrand (hover value 0.01127).",
+    "CustomerSatisfaction is likely recorded after purchase: potential leakage.",
+    "CustomerGender is the top feature: fairness review needed before any use."
+  ]
+}

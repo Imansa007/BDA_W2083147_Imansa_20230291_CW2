@@ -14,7 +14,10 @@ Split choice (documented for the report):
   - ProductID is used ONLY to make the split and is dropped from both output files.
 
 Input : data/silver_export.csv (native Kaggle columns are retained in Silver)
-Output: data/automl/automl_train.csv, data/automl/automl_test.csv  (git-ignored data)
+Output: data/automl/train/ and data/automl/test/  (git-ignored data), each holding the
+        CSV plus an MLTable file, the folder format Azure ML Studio's "Table (mltable)"
+        data asset expects
+
         outputs/automl_data_summary.json                             (counts, committed)
 """
 import json
@@ -41,10 +44,20 @@ test_groups = set(groups[: round(len(groups) * TEST_SHARE)])
 is_test = df[GROUP].astype(str).isin(test_groups)
 train, test = df[~is_test], df[is_test]
 
-out = Path("data/automl")
-out.mkdir(parents=True, exist_ok=True)
-train[FEATURES + [LABEL]].to_csv(out / "automl_train.csv", index=False)
-test[FEATURES + [LABEL]].to_csv(out / "automl_test.csv", index=False)
+MLTABLE = """paths:
+  - file: ./{name}
+transformations:
+  - read_delimited:
+      delimiter: ','
+      encoding: 'utf8'
+      header: all_files_same_headers
+"""
+for part_name, part in [("train", train), ("test", test)]:
+    folder = Path("data/automl") / part_name
+    folder.mkdir(parents=True, exist_ok=True)
+    csv_name = f"automl_{part_name}.csv"
+    part[FEATURES + [LABEL]].to_csv(folder / csv_name, index=False)
+    (folder / "MLTable").write_text(MLTABLE.format(name=csv_name))
 
 
 def balance(part):
