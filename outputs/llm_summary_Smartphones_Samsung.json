@@ -1,0 +1,53 @@
+{
+  "prompt_version": "summary-v1",
+  "model": "gpt-4.1-mini",
+  "token_usage": {
+    "prompt_tokens": 959,
+    "completion_tokens": 131
+  },
+  "generated_at": "2026-12-29T08:24:00+00:00",
+  "group": {
+    "ProductCategory": "Smartphones",
+    "ProductBrand": "Samsung"
+  },
+  "record_ids": [
+    5877,
+    5879,
+    5880,
+    5919,
+    5958,
+    6013,
+    6027,
+    6030,
+    6057,
+    6107
+  ],
+  "summary_context": "10 Samsung Smartphones records: mean price 1642.83, mean customer satisfaction 2.40 of 5, purchase intent rate 0.50, 6 records with satisfaction 2 or below.",
+  "aggregates": {
+    "record_count": 10,
+    "mean_price": 1642.83,
+    "mean_satisfaction": 2.4,
+    "purchase_intent_rate": 0.5,
+    "low_satisfaction_count": 6
+  },
+  "output": {
+    "key_findings": [
+      "The average price of Samsung Smartphones is relatively high at 1642.83.",
+      "Customer satisfaction is low with a mean rating of 2.40 out of 5.",
+      "More than half of the products (6 out of 10) have customer satisfaction ratings of 2 or below.",
+      "Purchase intent rate is moderate at 0.50, indicating half of the customers intend to buy."
+    ],
+    "evidence_fields": [
+      "mean_price",
+      "mean_satisfaction",
+      "low_satisfaction_count",
+      "purchase_intent_rate",
+      "record_count"
+    ],
+    "recommended_action": "Focus on improving product quality and customer satisfaction to increase purchase intent and justify the high price point."
+  },
+  "validation": {
+    "passed": true,
+    "errors": []
+  }
+}

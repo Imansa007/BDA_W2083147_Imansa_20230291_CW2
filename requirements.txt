@@ -1,4 +1,4 @@
-# Python packages for the scripts run from a local PC (Phases 2-3).
+# Python packages for the scripts run from a local PC (Phases 2-4).
 # Phase 1 notebooks run on Azure Databricks (Spark/Delta provided by the runtime);
 # the Azure Function has its own function_app/requirements.txt.
 azure-eventhub
@@ -7,3 +7,4 @@ pyarrow
 streamlit>=1.50
 altair
 azure-cosmos
+openai

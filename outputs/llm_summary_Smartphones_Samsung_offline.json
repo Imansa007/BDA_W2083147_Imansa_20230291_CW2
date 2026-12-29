@@ -1,0 +1,51 @@
+{
+  "prompt_version": "summary-v1",
+  "model": "offline-template",
+  "token_usage": null,
+  "generated_at": "2026-12-29T08:04:35+00:00",
+  "group": {
+    "ProductCategory": "Smartphones",
+    "ProductBrand": "Samsung"
+  },
+  "record_ids": [
+    5877,
+    5879,
+    5880,
+    5919,
+    5958,
+    6013,
+    6027,
+    6030,
+    6057,
+    6107
+  ],
+  "summary_context": "10 Samsung Smartphones records: mean price 1642.83, mean customer satisfaction 2.40 of 5, purchase intent rate 0.50, 6 records with satisfaction 2 or below.",
+  "aggregates": {
+    "record_count": 10,
+    "mean_price": 1642.83,
+    "mean_satisfaction": 2.4,
+    "purchase_intent_rate": 0.5,
+    "low_satisfaction_count": 6
+  },
+  "output": {
+    "key_findings": [
+      "The 10 Samsung Smartphones records have a mean price of 1642.83.",
+      "Mean customer satisfaction is 2.40 of 5, with 6 records at 2 or below.",
+      "The purchase intent rate across these records is 0.50."
+    ],
+    "evidence_fields": [
+      "ProductPrice",
+      "CustomerSatisfaction",
+      "PurchaseIntent",
+      "mean_price",
+      "mean_satisfaction",
+      "purchase_intent_rate",
+      "low_satisfaction_count"
+    ],
+    "recommended_action": "Review the low-satisfaction records in this group before planning further promotion."
+  },
+  "validation": {
+    "passed": true,
+    "errors": []
+  }
+}
