@@ -1,0 +1,5 @@
+# Packages for .github/workflows/evaluate.yml and for running the tests locally
+ruff==0.17.8
+pytest
+pandas
+openai
