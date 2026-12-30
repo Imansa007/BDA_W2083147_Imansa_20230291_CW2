@@ -8,3 +8,5 @@ local.settings.json
 .vscode/
 data/automl/
 desktop.ini
+*.mp4
+*.mkv
