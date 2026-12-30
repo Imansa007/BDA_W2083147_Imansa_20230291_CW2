@@ -23,9 +23,9 @@ Environment variables (never hard-coded, never committed):
   AZURE_OPENAI_DEPLOYMENT  deployment name (default gpt-4.1-mini)
 
 Usage:
-  python ml/llm_inference.py                       # live call (needs the env vars)
-  python ml/llm_inference.py --offline             # deterministic template, no API call
-  python ml/llm_inference.py --category Laptops --brand HP
+  python phase4_mlops/llm_inference.py                       # live call (needs the env vars)
+  python phase4_mlops/llm_inference.py --offline             # deterministic template, no API call
+  python phase4_mlops/llm_inference.py --category Laptops --brand HP
 """
 import argparse
 import json

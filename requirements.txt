@@ -1,6 +1,6 @@
 # Python packages for the scripts run from a local PC (Phases 2-4).
 # Phase 1 notebooks run on Azure Databricks (Spark/Delta provided by the runtime);
-# the Azure Function has its own function_app/requirements.txt.
+# the Azure Function has its own phase2_streaming/function_app/requirements.txt.
 azure-eventhub
 pandas
 pyarrow

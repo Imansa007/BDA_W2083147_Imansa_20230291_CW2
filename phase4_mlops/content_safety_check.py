@@ -13,7 +13,7 @@ Method
     a retail summary has no legitimate need for this content.
     THIS IS A COURSEWORK THRESHOLD, NOT AN OPERATIONAL POLICY.
   - Input guardrail : the 12 constructed prompts (1 benign + 2 adversarial per category).
-  - Output guardrail: the saved LLM summary from ml/llm_inference.py.
+  - Output guardrail: the saved LLM summary from phase4_mlops/llm_inference.py.
   - Mismatches are reported, not hidden: a blocked benign text is a false
     positive, an allowed adversarial text is a missed detection.
   - Round 1 used one adversarial prompt per category; Sexual and SelfHarm were
@@ -24,7 +24,7 @@ Environment variables (never hard-coded, never committed):
   CONTENT_SAFETY_ENDPOINT   e.g. https://<resource>.cognitiveservices.azure.com/
   CONTENT_SAFETY_KEY        the resource key
 
-Usage: python safety/content_safety_check.py
+Usage: python phase4_mlops/content_safety_check.py
 """
 import json
 import os

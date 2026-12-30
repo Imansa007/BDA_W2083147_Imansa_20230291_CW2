@@ -14,8 +14,8 @@ Week 10 lecture/lab practices applied:
   - all five satisfaction scores shown, so a zero count is visible, not missing
 
 Run:
-  python serving/export_gold_parquet.py          # once, builds the offline Gold file
-  streamlit run serving/app.py
+  python phase3_serving/export_gold_parquet.py          # once, builds the offline Gold file
+  streamlit run phase3_serving/app.py
 Cosmos mode needs COSMOS_ENDPOINT and COSMOS_KEY set in the terminal ($env:...).
 """
 import os
@@ -73,7 +73,7 @@ sources = (["Cosmos DB (live)"] if cosmos_ready else []) + (["Gold Parquet (offl
 
 st.sidebar.header("Filters")
 if not sources:
-    st.error("No data source: set COSMOS_ENDPOINT/COSMOS_KEY, or run serving/export_gold_parquet.py.")
+    st.error("No data source: set COSMOS_ENDPOINT/COSMOS_KEY, or run phase3_serving/export_gold_parquet.py.")
     st.stop()
 source = st.sidebar.radio("Data source", sources)
 categories = ["All", "Headphones", "Laptops", "Smart Watches", "Smartphones", "Tablets"]

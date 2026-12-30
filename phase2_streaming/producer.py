@@ -21,8 +21,8 @@ Secrets: the connection string is read ONLY from the EH_CONN_STR environment
 variable (never hard-coded). Event hub name from EH_NAME (default eh-sales).
 
 Usage:
-  python streaming/producer.py --dry-run --count 10      # print events, send nothing
-  python streaming/producer.py --rate 10 --seconds 120    # send 1,200 events
+  python phase2_streaming/producer.py --dry-run --count 10      # print events, send nothing
+  python phase2_streaming/producer.py --rate 10 --seconds 120    # send 1,200 events
 """
 import argparse
 import asyncio
