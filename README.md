@@ -8,8 +8,8 @@
 | Student ID | 2083147 (w2083147), IIT ID 20230291 |
 | Terminal digit (D0) | 7 |
 | Track | ODD: Consumer Electronics Sales and Purchase Intention |
-| Demonstration video (submission, 2 min 58 s) | https://youtu.be/-CqLt9jBoSg |
-| Extended walkthrough (optional extra, 21 min 25 s, not part of the submission) | https://youtu.be/WfRd-EGRBqI |
+| Demonstration video (submission, 2 min 58 s) | https://youtu.be/N1hUjwaO1JQ  |
+| Extended walkthrough (optional extra, 21 min 25 s, not part of the submission) | https://youtu.be/IkZVUI5l3m4 |
 | Azure | Azure for Students, Korea Central, resource group `rga-bda-w2083147` |
 
 The project takes one Kaggle file through four phases: a Delta lakehouse, a streaming pipeline with alerts, a serving layer with a dashboard, and machine learning with an LLM summary. The Silver table from Phase 1 feeds every later phase.
